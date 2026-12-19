@@ -5,6 +5,12 @@ Given a list of candles with varying fuels, and starting at some index, how many
 <img width="793" height="404" alt="image" src="https://github.com/user-attachments/assets/0e2511e2-d75a-4119-bfe8-0f8d82a01094" />
 <img width="780" height="497" alt="image" src="https://github.com/user-attachments/assets/db4de433-9a6d-49f3-8e53-82a93becba09" />
 
+Repo Navigation:
+- Program/
+  - main.luau                -- The main method for running the program through Roblox Studio
+  - SubproblemStruct.luau    -- The object-oriented code that runs the Bellman Equations and reports answers, and stores the subproblems
+  - runProgram.luau          -- The backend code for interaction with the UI in Roblox
+  - clientHandler.luau       -- The frontend code for interaction with the UI in Roblox
 
 Limitations: 
 - On Roblox Studio, I am unable to compute the answers to a list of more than 80 candles without the server crashing.
