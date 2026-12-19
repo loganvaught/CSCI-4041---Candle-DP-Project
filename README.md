@@ -1,10 +1,10 @@
 My program solves a specific problem:
 
-Given a list of candles with varying fuels, and starting at some index, how many candles can you blow out before they die?
+Given a list of candles with varying fuels, and starting at some index, how many candles can you blow out before they die? Going left or right removes 1 fuel from all candles.
 
 Limitations: 
 - On Roblox Studio, I am unable to compute the answers to a list of more than 80 candles without the server crashing.
-- I am unsure if there is a faster method at this time
+- I am unsure if there is a faster method at this time, but one future improvement is to terminate early once the time elapsed has surpassed the fuel of the largest candle to begin with.
 Findings:
 - Starting at index 1, or N, is trivial, taking N subproblem calculations
 - Starting in the middle leads to the most subproblem calculations
