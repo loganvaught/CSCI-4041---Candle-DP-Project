@@ -2,9 +2,14 @@
 
 Given a list of candles with varying fuels, and starting at some index, how many candles can you blow out before they die? Going left or right removes 1 fuel from all candles.
 
+<img width="793" height="404" alt="image" src="https://github.com/user-attachments/assets/0e2511e2-d75a-4119-bfe8-0f8d82a01094" />
+<img width="780" height="497" alt="image" src="https://github.com/user-attachments/assets/db4de433-9a6d-49f3-8e53-82a93becba09" />
+
+
 Limitations: 
 - On Roblox Studio, I am unable to compute the answers to a list of more than 80 candles without the server crashing.
 - I am unsure if there is a faster method at this time, but one future improvement is to terminate early once the time elapsed has surpassed the fuel of the largest candle to begin with.
+- If there are multiple solutions, it chooses the first one it comes across. This can lead to weird choices in the resulting path, but the answer is still optimal.
 
 Findings:
 - Starting at index 1, or N, is trivial, taking N subproblem calculations
