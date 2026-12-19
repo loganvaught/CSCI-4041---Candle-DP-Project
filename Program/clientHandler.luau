@@ -67,6 +67,11 @@ local function generateRequirements(runType)
 			return 0
 		end
 		
+		if #numbers > MAX_CANDLES then
+			displayFlash("Invalid N RNG value! Manual run detected, but you either added < 1, or > "..tostring(MAX_CANDLES).." candles. The computer can't handle that!")
+			return 0
+		end
+		
 		candles = numbers
 		
 		local startNumber = tonumber(inputManualStartBox.Text)
