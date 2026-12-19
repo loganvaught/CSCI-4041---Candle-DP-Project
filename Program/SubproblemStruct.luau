@@ -139,4 +139,48 @@ function SubproblemStruct.PrintContext()
 	--print(subproblemMatrix)
 end
 
+function SubproblemStruct.GetAnswer()
+	if context.n == -1 then
+		return -1
+	end
+	
+	return context.originalProblem.answer
+end
+
+function SubproblemStruct.GetTotalSubproblems()
+	if context.n == -1 then
+		return -1
+	end
+
+	return context.numberSuproblems
+end
+
+function SubproblemStruct.GetOverlap()
+	if context.n == -1 then
+		return -1
+	end
+
+	return context.totalOverlap
+end
+
+function SubproblemStruct.GetPathString()
+	if context.n == -1 then
+		return "Error: Context not initialized. This is not client's fault"
+	end
+	
+	local pathString = ""
+	local nextSubproblem = context.originalProblem
+	while nextSubproblem ~= nil do
+		-- If statement for spacing formatting quirk handling for first element
+		if pathString == "" then
+			pathString = tostring(nextSubproblem.nodeOn)
+		else
+			pathString = pathString.." "..tostring(nextSubproblem.nodeOn)
+		end
+		nextSubproblem = nextSubproblem.next
+	end
+	
+	return "Path: ["..pathString.."]"
+end
+
 return SubproblemStruct
