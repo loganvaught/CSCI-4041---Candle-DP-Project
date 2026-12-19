@@ -1,4 +1,4 @@
-My program solves a specific problem:
+## The Problem:
 
 Given a list of candles with varying fuels, and starting at some index, how many candles can you blow out before they die? Going left or right removes 1 fuel from all candles.
 
