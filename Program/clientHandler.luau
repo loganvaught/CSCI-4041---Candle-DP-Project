@@ -68,7 +68,7 @@ local function generateRequirements(runType)
 		end
 		
 		if #numbers > MAX_CANDLES then
-			displayFlash("Invalid N RNG value! Manual run detected, but you either added < 1, or > "..tostring(MAX_CANDLES).." candles. The computer can't handle that!")
+			displayFlash("Invalid candle count! Manual run detected, but you either added < 1, or > "..tostring(MAX_CANDLES).." candles. The computer can't handle that!")
 			return 0
 		end
 		
