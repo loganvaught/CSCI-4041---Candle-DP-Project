@@ -33,3 +33,4 @@ Set up the basic files in Roblox Studio (Roblox Studio download required)
 5. In the script from step 4, add your input candle fuel into the "candles" array. Form: {fuel1, fuel2, fuel3}. Add your input starting index into the "candleToStartAt" variable. candleToStartAt must be within bounds of 1 to N (the candles array is 1-indexed).
 7. Press RUN, and the output will be displayed in the output window (You may need to enable the output tab)
 <img width="293" height="303" alt="image" src="https://github.com/user-attachments/assets/92ef6ca5-ae59-467b-a2e2-567746e00414" />
+<img width="697" height="134" alt="image" src="https://github.com/user-attachments/assets/f3322477-f397-4a06-acd8-0ce9a5a35b17" />
